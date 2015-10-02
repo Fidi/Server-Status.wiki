@@ -8,7 +8,7 @@
 ### Runtime dependencies
  1. libconfig
  2. OpenSSL (optional encryption)
- 3. Any other third-party application to monitor an aspect of your server (e.g. `smartmontools` for HDD temperature)
+ 3. Any other third-party application to monitor an aspect of your server (e.g. _smartmontools_ for HDD temperature)
 
 
 Currently, ServerStatus does not yet support ARM architecture like the Raspberry Pi.
