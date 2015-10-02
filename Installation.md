@@ -2,7 +2,7 @@
 
 **Note:** If you do not wish to use OpenSSL or OpenSSL is not installed on your system, make sure to disable the according macro in `communication.h`.
 
-**Note2:** OS X 10.11 no longer provides OpenSSL with the system. However, the installation will still work if you have OpenSSL installed using Homebrew.
+**Note2:** OS X 10.11 no longer provides OpenSSL with the system. However, the installation will still work if you have OpenSSL installed using [Homebrew](http://brew.sh).
 
 ---
 
